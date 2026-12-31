@@ -228,12 +228,13 @@ th {
 }
 
 .box {
+    scroll-margin-top: 140px;
     border: 1px solid var(--border);
     padding: 18px;
     color: var(--text-main);
     margin-top: 16px;
     border-radius: 14px;
-    background-color: var(--bg-surface-soft);
+    background-color: var(--bg-surface);
 }
 
 textarea {
@@ -269,7 +270,7 @@ textarea {
 }
 
 .intro {
-    color: var(--text-muted);
+    color: var(--text-main);
     max-width: 70ch;
 }
 
